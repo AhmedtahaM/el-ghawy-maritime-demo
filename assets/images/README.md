@@ -10,9 +10,16 @@ These slots now hold photos supplied by the client. Keep them unless the client 
 | --- | --- |
 | about-port-cranes-sunset.jpg | About Us |
 | parts-caterpillar-engine.jpg | Featured Spare Parts, card 1 (engine room control panel) |
-| recruitment-seafarers.jpg | Services, Crew Recruitment card (ship officers on the bridge) |
-| safety-maritime.jpg | Services, Industrial Safety card (life jackets) |
 | news-1-port-coverage.jpg | News, card 1 (container ships at port; small file, fine at card size) |
+
+## Client photos kept, not on the page
+
+These two photos were removed from the Services cards so all 10 cards show icons only. Copies are kept in `unused/` (the originals also remain in this folder for reuse). Nothing on the page links to them now.
+
+| File | Previously used in |
+| --- | --- |
+| unused/safety-maritime.jpg | Services, Industrial Safety card (life jackets) |
+| unused/recruitment-seafarers.jpg | Services, Crew Recruitment card (ship officers on the bridge) |
 
 ## Still temporary (replace later)
 

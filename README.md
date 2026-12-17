@@ -24,11 +24,13 @@ There is no build step. Edit the files and push to `main`; Pages updates in a mi
 
 - Colours: the `:root` block at the top of `assets/css/style.css`.
 - Images: keep the same file names and sizes, or update the `src`, `width` and `height` in `index.html`.
-- Phone number: shown as `+20 01039425110`; the call and WhatsApp links use `+201039425110`.
+- Phone number: shown as plain text `+20 103 942 5110` in the top bar and footer (no call or WhatsApp link on the page). Email links use mailto.
+- The Spare Parts button opens an email to the client with the subject "Spare parts list request".
+- Service cards show icons only (no photos). The two old Services photos are kept in `assets/images/unused/`.
 
 ## Open items before launch
 
-- Company stats (10+ Years Experience, 24/7 Port Support, 50+ Ports Covered) need client confirmation.
+- Company stats row: 24/7 Port Support, All Egyptian Ports, Fast Response. The two text stats are generic (no numbers); confirm the 24/7 claim with the client.
 - The LinkedIn link is a company search link until the client's official page URL is known.
 - Several photos are temporary stock images (see `assets/images/README.md`).
 

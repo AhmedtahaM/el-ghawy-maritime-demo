@@ -8,8 +8,8 @@ No attribution needed. These photos were supplied for this website by the client
 | --- | --- |
 | assets/images/about-port-cranes-sunset.jpg | About Us |
 | assets/images/parts-caterpillar-engine.jpg | Featured Spare Parts, card 1 (engine room control panel) |
-| assets/images/recruitment-seafarers.jpg | Services, Crew Recruitment card (ship officers on the bridge) |
-| assets/images/safety-maritime.jpg | Services, Industrial Safety card (life jackets) |
+| assets/images/recruitment-seafarers.jpg | Not shown on the page now (copy in assets/images/unused/) |
+| assets/images/safety-maritime.jpg | Not shown on the page now (copy in assets/images/unused/) |
 | assets/images/news-1-port-coverage.jpg | News, card 1 (container ships at port) |
 
 ## Temporary Unsplash photos
