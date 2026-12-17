@@ -1,6 +1,6 @@
 # Image replacement list
 
-Keep the same file name, or update the `src` in `index.html`. Use a photo of the same orientation, at least as large as the size listed, and save it as JPEG under 500 KB where possible.
+Keep the same file name, and put the new file in this folder. The page imports these files by name, so no code change is needed. Use a photo of the same orientation, at least as large as the size listed, and save it as JPEG under 500 KB where possible.
 
 ## Client photos (in use)
 
@@ -31,8 +31,10 @@ These two photos were removed from the Services cards so all 10 cards show icons
 | news-2-parts-partnership.jpg | News, card 2 | 800 x 534 | Spare parts stock, a warehouse, or the partner's products |
 | news-3-crew-recruitment.jpg | News, card 3 | 800 x 600 | Seafarers or a crew recruitment event (now a ship deck photo) |
 
+The image width and height used on the page are set in `src/data/parts.js` and `src/data/news.js` (and in the hero and about components). Change them there if a new photo has a different size.
+
 Logo and icons (do not redraw or recolour):
 
 - `../logo.jpg` - web copy of the approved logo
 - `../img-original/el-ghawy-logo-original.jpg` - original file
-- `../icons/` - favicon and apple touch icon
+- `public/icons/` (in the repo root) - favicon and apple touch icon
